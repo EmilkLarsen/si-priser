@@ -3,11 +3,11 @@
  "total_rows": 147746,
  "chains": {
   "merkur_si": {
-   "products": 132768,
+   "products": 147730,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18006.5
+   "seconds": 10886.0
   }
  }
 }
