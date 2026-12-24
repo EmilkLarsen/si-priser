@@ -2,11 +2,11 @@
  "date": "2026-12-24",
  "chains": {
   "merkur_si": {
-   "products": 146346,
+   "products": 147068,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18004.4
+   "seconds": 1024.6
   }
  }
 }
