@@ -1,13 +1,13 @@
 {
  "date": "2027-01-02",
- "total_rows": 148289,
+ "total_rows": 148389,
  "chains": {
   "merkur_si": {
-   "products": 39106,
+   "products": 53908,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18004.4
+   "seconds": 18005.0
   }
  }
 }
